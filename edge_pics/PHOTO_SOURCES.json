@@ -1,0 +1,82 @@
+[
+  {
+    "person": "Sherry Yang",
+    "file": "sherry.jpg",
+    "page": "https://sherryy.github.io/",
+    "image": "https://sherryy.github.io/imgs/sherry.jpeg",
+    "note": "NYU Courant / Google DeepMind. Main headshot on Sherry Yang's research homepage."
+  },
+  {
+    "person": "Hang Qi",
+    "file": "hang.jpg",
+    "page": "https://hangqi.io/",
+    "image": "https://hangqi.io/images/avatar_sqr.jpg",
+    "note": "Google DeepMind. Profile avatar on Hang Qi's research homepage."
+  },
+  {
+    "person": "Sergey Levine",
+    "file": "sergey.jpg",
+    "page": "https://vcresearch.berkeley.edu/faculty/sergey-levine",
+    "image": "https://vcresearch.berkeley.edu/sites/default/files/2023-04/sergey_levin_20200122_AVL_0050.jpg",
+    "note": "UC Berkeley faculty portrait, identified as headshot of Sergey Levine. © UC Regents, all rights reserved."
+  },
+  {
+    "person": "Abhinav Gupta",
+    "file": "abhinav.jpg",
+    "page": "https://www.ri.cmu.edu/ri-faculty/abhinav-gupta/",
+    "image": "https://data.ri.cmu.edu/storage/people/2016/12/gupta-ri-crop.jpg",
+    "note": "Carnegie Mellon University Robotics Institute faculty portrait. Alt text identifies Abhinav Gupta."
+  },
+  {
+    "person": "Ming-Yu Liu",
+    "file": "mingyu.jpg",
+    "page": "https://mingyuliu.net/",
+    "image": "https://mingyuliu.net/images/mingyu_2026.jpg",
+    "note": "NVIDIA. Portrait on research homepage. Alt text identifies Ming-Yu Liu."
+  },
+  {
+    "person": "Jia Deng",
+    "file": "jia.jpg",
+    "page": "https://www.cs.princeton.edu/~jiadeng/",
+    "image": "https://www.cs.princeton.edu/~jiadeng/img/jiadeng.jpg"
+  },
+  {
+    "person": "Guangyao (Stannis) Zhou",
+    "file": "stannis.jpg",
+    "page": "https://stanniszhou.github.io/",
+    "image": "https://stanniszhou.github.io/img/portrait.jpg"
+  },
+  {
+    "person": "Andrew Dai",
+    "file": "andrew.jpg",
+    "page": "https://elorian.ai/team",
+    "image": "https://elorian.ai/assets/team-andrew-dai.jpg"
+  },
+  {
+    "person": "Shuaiyi Huang",
+    "file": "shuaiyi.jpg",
+    "page": "https://shuaiyihuang.github.io/",
+    "image": "https://shuaiyihuang.github.io/images/hsy/shuaiyi.jpg"
+  },
+  {
+    "person": "Zhutian (Skye) Yang",
+    "file": "skye.jpg",
+    "page": "https://zt-yang.com/",
+    "image": "https://raw.githubusercontent.com/zt-yang/zhutian-yang-website/refs/heads/main/img/zhutianyang.jpg"
+  },
+  {
+    "person": "Felix Juefei-Xu",
+    "file": "felix.jpg",
+    "note": "J2A workshop materials"
+  },
+  {
+    "person": "Chen Feng",
+    "file": "Chen_Feng.webp",
+    "note": "Provided by the workshop organizers"
+  },
+  {
+    "person": "Yongqing Liang",
+    "file": "yongqing_liang.webp",
+    "note": "Provided by the workshop organizers"
+  }
+]
